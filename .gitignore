@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.o
+*.dSYM/
+.editor-backups/
+.game-session
+drafts/
+*.zip
+node_modules/
