@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>云津行纪 · 数据结构游学录</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main id="map">
+      <div id="back"></div>
+      <div class="shade"></div>
+      <div id="sparks"></div>
+      <header>
+        <div class="brand">
+          <div>云津行纪<span class="seal">游学</span></div>
+          <small>数 据 结 构 &nbsp; · &nbsp; 江 湖 卷</small>
+        </div>
+        <nav>
+          <button data-act="book"><i data-icon="book"></i>行记</button>
+          <button data-act="battle"><i data-icon="sword"></i>守灯</button>
+          <button data-act="studio"><i data-icon="leaf"></i>实验台</button>
+          <button data-act="lab"><i data-icon="code"></i>C 工坊</button>
+          <button data-act="settings" aria-label="设置与存档" title="设置与存档">
+            <i data-icon="gear"></i>
+          </button>
+        </nav>
+      </header>
+      <div id="route"></div>
+      <aside id="mission"></aside>
+      <div id="chapters"></div>
+    </main>
+    <dialog id="sheet"></dialog>
+    <div id="toast" role="status"></div>
+    <script src="atlas.js"></script>
+    <script src="puzzles.js"></script>
+    <script src="game.js"></script>
+    <script src="lab.js"></script>
+    <script src="studio.js"></script>
+  </body>
+</html>
